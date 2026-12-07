@@ -1,0 +1,17 @@
+{
+  "name": "ai-crawler-check",
+  "version": "1.0.0",
+  "description": "Can GPTBot, ClaudeBot, PerplexityBot and 5 other AI crawlers reach your site? Edge block vs robots.txt, Cloudflare detection, no false accusations.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ZAOURI SARL AU (https://www.zaouri.com)",
+  "homepage": "https://www.zaouri.com/outils/robots-ia",
+  "repository": { "type": "git", "url": "https://github.com/Suprjack/ai-crawler-check.git" },
+  "bin": { "ai-crawler-check": "cli.ts" },
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --no-warnings test/robots-ia.test.mjs",
+    "check": "node --no-warnings cli.ts"
+  },
+  "keywords": ["geo", "seo", "robots.txt", "gptbot", "claudebot", "perplexitybot", "ai-crawlers", "cloudflare"]
+}
